@@ -1,4 +1,6 @@
 ## Endpoints
+All endpoints require an authentication header:  
+**Authorization : Bearer [API KEY]**
 
 ### GET /api/v1/lookup
 
